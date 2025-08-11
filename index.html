@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy 4th Monthsary</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Floating hearts animation */
+    @keyframes float {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-200px) scale(1.5); opacity: 0; }
+    }
+    .heart {
+      position: absolute;
+      animation: float 4s linear infinite;
+    }
+    .heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .heart:nth-child(2) { left: 30%; animation-delay: 1s; }
+    .heart:nth-child(3) { left: 50%; animation-delay: 2s; }
+    .heart:nth-child(4) { left: 70%; animation-delay: 3s; }
+    .heart:nth-child(5) { left: 90%; animation-delay: 1.5s; }
+
+    /* Card hover effect */
+    .message-card {
+      transition: all 0.3s ease-in-out;
+    }
+    .message-card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+                  0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-pink-100 to-pink-200 overflow-hidden flex items-center justify-center min-h-screen p-6 md:p-10">
+
+  <!-- Floating hearts -->
+  <div class="heart text-pink-400 text-2xl md:text-4xl">❤️</div>
+  <div class="heart text-pink-300 text-xl md:text-3xl">💖</div>
+  <div class="heart text-pink-500 text-2xl md:text-4xl">💘</div>
+  <div class="heart text-pink-400 text-xl md:text-3xl">❤️</div>
+  <div class="heart text-pink-300 text-2xl md:text-4xl">💖</div>
+
+  <!-- Message Card -->
+  <div class="message-card bg-white backdrop-blur-sm bg-opacity-90 shadow-xl rounded-2xl p-6 md:p-10 text-center w-full max-w-[340px] md:max-w-2xl relative z-10 mx-4 overflow-y-auto max-h-[90vh]">
+    <h1 class="text-2xl md:text-4xl font-bold text-pink-600 mb-6 md:mb-8 animate-bounce leading-tight">
+      💖 Happy 4th Monthsary 💖
+    </h1>
+
+    <div class="space-y-4 md:space-y-6">
+      <p class="text-gray-700 text-sm md:text-lg leading-relaxed">
+        Hi Baby! Happy 4th monthsary! 🥰
+      </p>
+      
+      <div class="space-y-2 md:space-y-3 text-gray-600 text-sm md:text-base leading-relaxed">
+        <p>I just want to take a moment to tell you how much I love you.</p>
+        <p>Ngan always ak nag ppray na kunta magpadayon ta sa atong relationship.</p>
+        <p>Ngan manabo an atun mga plano in the future na magkaupod kit duha.</p>
+        <p>Ngan sorry sa mga times na nag aaway kita🥺 Sorry po sakon mga sala🥺.</p>
+        <p>Thank you for being so patient with me and for always being there.</p>
+        <p>Ngan thank you for all the love and support you give me.</p>
+        <p>I'm so grateful to have you in my life.</p>
+        <p>I love you so much, and I can't wait to see what the future holds for us.</p>
+        <p>I'm so lucky to have you by my side.</p>
+        <p>No more drama na ha? 😅</p>
+        <p>Medj na uubos na akon english be. 😂</p>
+        <p>Basta be always remember that I love you so much.</p>
+        <p>Ngan hinay always ha? 😘</p>
+        <p>Ngan pag ppray ta always.</p>
+      </div>
+
+      <div class="text-gray-700 text-sm md:text-lg font-medium mt-4 md:mt-6">
+        <p>I'm happy to be with you, always. 💕</p>
+        <p>I love you so much, my baby! 🥰</p>
+        <p>Happy 4th monthsary again! 🥳</p>
+        <p>Dd nala anay akon message abot mal late na ak be sa work 😅</p>
+        <p class="text-pink-600 font-bold">I love you always! Mwuaaa💖</p>
+      </div>
+    </div>
+
+    <div class="flex justify-center gap-4 md:gap-6 mt-6 md:mt-8">
+      <span class="text-2xl md:text-3xl animate-pulse hover:scale-125 transition-transform">🌸</span>
+      <span class="text-2xl md:text-3xl animate-pulse hover:scale-125 transition-transform">💑</span>
+      <span class="text-2xl md:text-3xl animate-pulse hover:scale-125 transition-transform">🌸</span>
+    </div>
+  </div>
+
+</body>
+</html>
